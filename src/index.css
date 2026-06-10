@@ -1,0 +1,37 @@
+/* Great Vibes for large display headings, Nunito for all readable body/UI text */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-love-dark: #1a000e;
+  --color-love-magenta: #d90479;
+  --color-love-light: #fce6f2;
+
+  --font-romantic: "Great Vibes", cursive;
+  --font-sans: "Nunito", sans-serif;
+}
+
+body {
+  @apply bg-love-dark text-love-light font-sans overflow-x-hidden antialiased;
+  cursor: crosshair; 
+  caret-color: var(--color-love-magenta); 
+}
+
+button, a, input {
+  cursor: crosshair !important; 
+}
+
+/* The glitch effect you added earlier */
+@keyframes subtle-glitch {
+  0% { transform: translate(0) }
+  20% { transform: translate(-2px, 1px) }
+  40% { transform: translate(-1px, -1px) }
+  60% { transform: translate(2px, 1px) }
+  80% { transform: translate(1px, -1px) }
+  100% { transform: translate(0) }
+}
+
+.glitch-hover:hover {
+  animation: subtle-glitch 0.2s linear infinite;
+  text-shadow: 2px 0 #00ffff, -2px 0 #d90479;
+}
